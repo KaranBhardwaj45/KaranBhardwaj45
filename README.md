@@ -104,7 +104,7 @@ My approach to engineering emphasizes clean architecture, maintainable code, per
 ### Cloud, DevOps & Tooling
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman&theme=dark" />
 </p>
 
 ### Engineering Tools
